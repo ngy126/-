@@ -1,0 +1,208 @@
+<audio id="bgMusic" loop>
+  <source src="/storage/emulated/0/DCIM/Camera/一.mp3" type="audio/mpeg">
+</audio>
+<script>
+  // 用户点击页面任意位置开始播放
+  document.addEventListener('click', function() {
+    document.getElementById('bgMusic').play();
+  });
+</script>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+</script>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宇</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .page-container {
+            border: 1px solid #ddd;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            min-height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .page-content {
+            display: none;
+        }
+        .page-content.active {
+            display: block;
+            animation: fadeIn 0.5s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .pagination button {
+            padding: 8px 16px;
+            border: 1px solid #007bff;
+            background: #fff;
+            color: #007bff;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .pagination button:hover {
+            background: #007bff;
+            color: white;
+        }
+        .pagination button:disabled {
+            border-color: #ccc;
+            color: #ccc;
+            cursor: not-allowed;
+            background: #f5f5f5;
+        }
+        .page-numbers {
+            display: flex;
+            gap: 5px;
+        }
+        .page-number {
+            width: 36px;
+            height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        .page-number:hover {
+            border-color: #007bff;
+            color: #007bff;
+        }
+        .page-number.active {
+            background: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+    </style>
+</head>
+<body>
+    <!-- 页面内容容器 -->
+    <div class="page-container">
+        <!-- 第1页内容 -->
+        <div class="page-content active" data-page="1">
+            <h2></h2>
+            <img src="https://pub-141831e61e69445289222976a15b6fb3.r2.dev/Image_to_url_V2/1000014303-imagetourl.cloud-1772162661670-g8383y.jpg"width="270" height="270" alt="压缩显示">
+        </div>
+
+        <!-- 第2页内容 -->
+        <div class="page-content" data-page="2">
+            <h2>第2页千禧梦</h2>
+            <p>想好了吗？我猜你压根就没想吧，经过这几天你也有所收获…你…不诚实……我在想如果明天比今天更好那一定是在梦里，是啊，有人一直忘不掉千禧年，还记得那年凉亭吗？那是一个炎热的夏天…还记得那张超市广告单吗？商场里的游乐场……玩着喷色笔，吃着西瓜糖看着电视……… 这不就是一场梦吗？</p>
+        </div>
+
+        <!-- 第3页内容 -->
+        <div class="page-content" data-page="3">
+            <h2>第3页反思</h2>
+            <p>你…还是真正的你吗？当初在你拥有人生第一台手机时你应该是高兴，但人是会变的…现在你有了新的就会忘了那个最初陪伴你的东西，正所谓新人换旧人，当然我不是在刻意诋毁你和你的手机，你应该反思，你不可能只生活在一款游戏当中…出去走走……</p>
+        </div>
+
+        <!-- 第4页内容（可继续添加更多页面） -->
+        <div class="page-content" data-page="4">
+            <h2>第4页？？？</h2>
+            <p>你看到这了？哈哈但愿吧…你还会看下去吗？(ʚ̴̶̷́ .̠ ʚ̴̶̷̥̀ ू)</p>
+        </div>
+        
+         <!-- 第5页内容（可继续添加更多页面） -->
+        <div class="page-content" data-page="5">
+            <h2>第5页梦</h2>
+            <p>给你讲一个故事吧，《梦》我做了场噩梦，梦见我在循环高楼中被人追杀，要杀我的不是人而是恐惧……一路来到楼顶我眼一黑，当我睁开眼看到的不是冰冷的天花板，我正身处于一处亭院旁，眼前并没有什么人…可我还沉浸在逃里恐惧的喜悦中，一个陌生人向我走来……没人知道那人是谁看清脸，只有我自己清楚……</p>
+        </div>
+        
+         <!-- 第6页内容（可继续添加更多页面） -->
+        <div class="page-content" data-page="6">
+            <h2>卍卐〆￡￡✡✯✹</h2>
+            <!DOCTYPE html>
+                       <img src="https://pub-141831e61e69445289222976a15b6fb3.r2.dev/Image_to_url_V2/1000014326-imagetourl.cloud-1772174261161-7cdwfm.jpg"width="270" height="270" alt="压缩显示">
+        </div>
+           
+        </div>
+   </div>
+
+    <!-- 分页导航 -->
+    <div class="pagination">
+        <button id="prevPage">上一页</button>
+        <div class="page-numbers" id="pageNumbers"></div>
+        <button id="nextPage">下一页</button>
+    </div>
+
+    <script>
+        // 获取所有页面内容和分页元素
+        const pageContents = document.querySelectorAll('.page-content');
+        const totalPages = pageContents.length;
+        let currentPage = 1;
+        const pageNumbersContainer = document.getElementById('pageNumbers');
+        const prevBtn = document.getElementById('prevPage');
+        const nextBtn = document.getElementById('nextPage');
+
+        // 初始化页码按钮
+        function renderPageNumbers() {
+            pageNumbersContainer.innerHTML = ''; // 清空现有页码
+            for (let i = 1; i <= totalPages; i++) {
+                const pageNum = document.createElement('div');
+                pageNum.className = `page-number ${i === currentPage ? 'active' : ''}`;
+                pageNum.textContent = i;
+                pageNum.addEventListener('click', () => goToPage(i));
+                pageNumbersContainer.appendChild(pageNum);
+            }
+            updateButtons(); // 更新按钮状态
+        }
+
+        // 切换到指定页面
+        function goToPage(page) {
+            if (page < 1 || page > totalPages) return; // 边界检查
+            // 隐藏当前页，显示目标页
+            document.querySelector(`.page-content.active`).classList.remove('active');
+            document.querySelector(`.page-content[data-page="${page}"]`).classList.add('active');
+            currentPage = page;
+            renderPageNumbers(); // 更新页码样式
+        }
+
+        // 更新上一页/下一页按钮状态
+        function updateButtons() {
+            prevBtn.disabled = currentPage === 1;
+            nextBtn.disabled = currentPage === totalPages;
+        }
+
+        // 绑定按钮事件
+        prevBtn.addEventListener('click', () => goToPage(currentPage - 1));
+        nextBtn.addEventListener('click', () => goToPage(currentPage + 1));
+
+        // 初始化页面
+        renderPageNumbers();
+    </script>
+</body>
+</html>
